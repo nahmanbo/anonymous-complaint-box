@@ -1,5 +1,5 @@
 import express from "express";
-import riddleRouter from "./routes/riddleRouter.js";
+import complaintsRouter from "./routes/complaints.js";
 import { logger } from "./utils/loggerHelper.js";
 
 const PORT = 1212;
@@ -10,8 +10,7 @@ app.use(express.json());
 app.use(logger);
 
 // Routes
-app.use("/riddles", riddleRouter);
-app.use("/players", playerRouter);
+app.use("/riddles", complaintsRouter);
 
 // Start Server
 app.listen(PORT, () => {
