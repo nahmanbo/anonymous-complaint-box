@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit an Anonymous Complaint</title>
+  <link rel="stylesheet" href="/css/main.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>Submit an Anonymous Complaint</h1>
+    <p class="subtitle">Fill out the form below. No names, no tracking.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <p class="subtitle">Please provide the details of your complaint:</p>
+
+      <form method="POST" action="/submit" >
+  
+        <fieldset>
+          <legend>Category</legend>
+          <select id="category" name="category" required>
+            <option value="" selected disabled>— Select a category —</option>
+            <option value="food">Food</option>
+            <option value="equipment">Equipment</option>
+            <option value="orders">Orders</option>
+            <option value="other">Other</option>
+          </select>
+        </fieldset>
+            
+        <fieldset>
+          <legend>Complaint Message</legend>
+          <textarea id="message" name="message" required placeholder="Describe your complaint..."></textarea>
+        </fieldset>
+      
+        <button class="btn" type="submit">Send Complaint</button>
+      </form>
+      
+    <p><a href="/">← Back to Home</a></p>
+  </main>
+</body>
+</html>

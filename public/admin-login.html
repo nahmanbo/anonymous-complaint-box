@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="/css/main.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>Admin Login</h1>
+    <p class="subtitle">Enter your admin username and password to view complaints</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form method="POST" action="/admin">
+        <fieldset>
+          <legend>Username</legend>
+          <input type="text" name="username" required placeholder="Enter username"/>
+        </fieldset>
+
+        <fieldset>
+          <legend>Password</legend>
+          <input type="password" name="password" required placeholder="Enter password"/>
+        </fieldset>
+
+        <button class="btn" type="submit">Login</button>
+      </form>
+
+      <p><a href="/">← Back to Home</a></p>
+    </section>
+  </main>
+</body>
+</html>
