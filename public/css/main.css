@@ -1,99 +1,105 @@
-/* בסיס */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f0f0;
-    margin: 0;
-    padding: 0;
-  }
-  
-  /* קונטיינר כללי: מרכז טקסט ותוכן ללא flex */
-  .container {
-    max-width: 800px;
-    margin: 0 auto;        /* מרכז את הקונטיינר עצמו */
-    padding: 20px;
-    text-align: center;    /* ממרכז טקסט ותוכן אינליין/inline-block */
-  }
-  
-  /* כותרת */
-  header {
-    margin-bottom: 30px;
-  }
-  
-  /* כרטיס: גם כאן מרכז טקסט ותוכן ללא flex */
-  .card {
-    background-color: #fff;
-    border-radius: 6px;
-    padding: 15px;
-    margin-bottom: 20px;
-    box-shadow: 0 0 5px rgba(0,0,0,0.1);
-    text-align: center;    /* ממרכז טקסט ותוכן אינליין/inline-block */
-  }
-  
-  h1, h2 {
-    margin-top: 0;
-  }
-  
-  /* משפט מודגש לפני הכפתורים */
-  .highlight-text {
-    font-weight: bold;
-    font-size: 1.1em;
-    color: #333;
-    margin-bottom: 20px;
-  }
-  
-  /* עוטף הכפתורים: בלי flex, משתמשים במרכוז טקסט */
-  .actions {
-    width: 100%;
-    text-align: center;    /* מוודא שמרכוז יעבוד גם לאלמנטים inline/inline-block */
-  }
-  
-  /* כפתורים בטור, בגודל קבוע, ממורכזים ע"י margin:auto */
-  .btn {
-    display: block;        /* כדי שיהיו אחד מתחת לשני */
-    width: 400px;          /* רוחב קבוע */
-    margin: 8px auto;      /* מרכז אופקית */
-    background-color: #007bff;
-    color: white;
-    padding: 10px 15px;
-    border-radius: 4px;
-    text-decoration: none;
-    text-align: center;    /* טקסט ממורכז בתוך הכפתור */
-  }
-  
-  .btn:hover {
-    background-color: #0056b3;
-  }
-  
-  /* טופס אדמין ממורכז, תוויות נשארות מיושרות לשמאל */
-  .admin-form {
-    width: 100%;
-    max-width: 400px;      /* מרכז את הטופס בתוך הכרטיס */
-    margin: 0 auto;        /* מרכוז אופקי של הבלוק */
-    text-align: left;      /* תוויות ושדות לשמאל */
-  }
-  
-  .admin-form label {
-    margin-top: 10px;
-    margin-bottom: 5px;
-  }
-  
-  .admin-form input {
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-  }
-  
-  /* טקסט משני */
-  .muted {
-    color: #666;
-    font-size: 0.9em;
-  }
-  
-  /* רספונסיביות: במסכים צרים הכפתור יתפוס את הרוחב הזמין */
-  @media (max-width: 520px) {
-    .btn {
-      width: 100%;
-      max-width: 400px;
-    }
-  }
-  
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;       
+  padding: 20px;
+  text-align: center;    
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  margin: 20px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;    
+}
+
+.subtitle,
+.highlight-text {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+
+.btn {
+  display: block;      
+  width: 400px;         
+  margin: 8px auto;   
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  text-align: center;   
+}
+
+.admin-form {
+  width: 100%;
+  max-width: 400px;      /* מרכז את הטופס בתוך הכרטיס */
+  margin: 0 auto;
+  text-align: left;
+}
+
+.admin-form label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+/* שדות טופס בסיסיים */
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  max-width: 600px;      /* מגבלת רוחב נוחה */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+  box-sizing: border-box; /* שלא יחרוג מהרוחב */
+}
+
+textarea {
+  height: 150px;         
+  width: 100%;
+}
+
+
+fieldset {
+  width: 100%;
+  margin: 16px auto 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+}
+
+legend {
+  padding: 0 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+
+/* טקסט משני */
+.muted {
+  color: #666;
+  font-size: 0.9em;
+}
+
+
