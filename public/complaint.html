@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit a Complaint</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Submit a Complaint</h1>
+    <p class="subtitle">Fill in the details below and submit your anonymous complaint.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <form method="POST" action="/submit" class="admin-form">
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+          <option value="">-- Select a category --</option>
+          <option value="food">Food</option>
+          <option value="equipment">Equipment</option>
+          <option value="orders">Orders</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Complaint Message</label>
+        <textarea id="message" name="message" rows="6" required placeholder="Describe your complaint..."></textarea>
+
+        <button class="btn" type="submit">Send Complaint</button>
+      </form>
+    </section>
+    <p><a href="/">← Back to Home</a></p>
+  </main>
+</body>
+</html>

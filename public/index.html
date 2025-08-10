@@ -1,35 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anonymous Complaints Box</title>
-    <link rel="stylesheet" href="./css/main.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anonymous Complaints Box – Military Base</title>
+  <link rel="stylesheet" href="/css/main.css"/>
 </head>
 <body>
-    <header class="container">
-        <h1>Anonymous Complaints Box</h1>
-        <p class="subtitle">Your feedback matters — the form is anonymous, and the content is sent directly to the system.</p>
-      </header>
+  <header class="container">
+    <h1>Anonymous Complaints Box</h1>
+    <p class="subtitle">
+      Share your feedback safely — no names, no tracking, fully anonymous.
+    </p>
+  </header>
 
-      <main class="container">
-        <section class="card">
-          <h2>Submit a Complaint</h2>
-          <p>Click below to open the anonymous complaint form.</p>
-          <a class="btn" href="/complaint.html">Open Form</a>
-        </section>
+  <main class="container">
+    <section class="card">
+      <p class="highlight-text">Please select one of the options below:</p>
 
-        <section class="card">
-            <h2>Admin Login</h2>
-            <form method="POST" action="/admin" class="admin-form">
-              <label for="password">Password</label>
-              <input id="password" name="password" type="password" required autocomplete="current-password" />
-              <button class="btn" type="submit">Login</button>
-            </form>
-            <small class="muted">For commanders only.</small>
-          </section>
-        </main>
-    
-    </body>
+      <div class="actions">
+        <a class="btn btn-primary" href="/complaint.html">
+          Submit a Complaint (Soldier)
+        </a>
+        <a class="btn btn-outline" href="/admin-login.html">
+          Admin Access
+        </a> 
+      </div>
+    </section>
+  </main>
+</body>
 </html>
